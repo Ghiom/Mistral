@@ -1,0 +1,28 @@
+{%- extends "base.html" %}
+
+{%- block extrahead %}
+  {{ super() }}
+  <link rel="stylesheet" href="{{ 'assets/css/custom.css'|url }}">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ page.title|e }}">
+  <meta property="og:description" content="{{ page.description if page.description else config.site_description }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title|e }}">
+  <meta name="twitter:description" content="{{ page.description if page.description else config.site_description }}">
+{%- endblock %}
+
+{%- block site_nav %}
+  {{ super() }}
+{%- endblock %}
+
+{%- block site_footer %}
+  {{ super() }}
+{%- endblock %}
+
+{%- block analytics %}
+  {# Ajoutez ici votre code d'analytics si nécessaire #}
+  {{ super() }}
+{%- endblock %}

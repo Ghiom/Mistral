@@ -1,0 +1,161 @@
+site_name: Coghit
+site_description: Formations à la souveraineté numérique, écologie, sécurité numérique et outils libres
+site_author: Coghit
+site_url: https://coghit.fr/
+
+# Repository
+repo_name: Coghit/coghit.fr
+repo_url: https://github.com/Coghit/coghit.fr
+edit_uri: edit/main/docs/
+
+# Theme
+theme:
+  name: material
+  custom_dir: overrides
+  language: fr
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Passer en mode sombre
+    - scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Passer en mode clair
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.top
+    - navigation.sections
+    - navigation.indexes
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - content.code.annotate
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+    view: material/eye
+
+# Navigation
+nav:
+  - Accueil: index.md
+  - Nos formations: formations/index.md
+  - Contact: contact.md
+  - Accessibilité: legal/accessibilite.md
+  - CGV: legal/cgv.md
+  - Mentions légales: legal/mentions.md
+  - RGPD: legal/rgpd.md
+  - Réclamation: legal/reclamation.md
+
+# Plugins
+plugins:
+  - search:
+      lang: fr
+      separator: '[\[\],!\?;:]'  
+  - social:
+      cards: true
+      cards_layout: default
+
+# Markdown extensions
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.magiclink:
+      normalize_issue_symbols: true
+      repo_url_shorthand: true
+      user: Coghit
+      repo: coghit.fr
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.snippets:
+      base_path: docs
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+      combine_header_slug: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
+  - pymdownx.tilde
+
+# Extra CSS/JS
+extra_css:
+  - assets/css/custom.css
+
+extra_javascript:
+  - assets/js/custom.js
+
+# Social
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Coghit
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/company/coghit
+    - icon: material/email
+      link: mailto:contact@coghit.fr
+  
+# Analytics (optionnel)
+# google_analytics:
+#   - UA-XXXXXXXX-X
+#   - auto
+
+# Copyright
+copyright: |
+  &copy; 2025 Coghit - Formations à la souveraineté numérique
+  <br>
+  <a href="/legal/mentions">Mentions légales</a> | 
+  <a href="/legal/rgpd">Politique de confidentialité</a> | 
+  <a href="/legal/cgv">CGV</a>
+
+# Exclude from build
+exclude_docs: |
+  .*\n  __pycache__\n  *.pyc
+  *.pyo
+  *.pyd
+  .Python
+  env/
+  venv/
+  .env/
+  .venv/
+  requirements.txt
+  node_modules/
+  package-lock.json
+  package.json

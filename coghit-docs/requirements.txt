@@ -1,0 +1,6 @@
+mkdocs==1.6.1
+mkdocs-material==9.5.48
+mkdocs-minify-plugin==0.8.0
+mkdocs-social-cards==0.4.0
+pymdown-extensions==10.10.3
+python-markdown-math==0.8
